@@ -18,5 +18,5 @@ I primarily program in Java, but you will also find projects of mine from other 
 
 I am currently developing sample projects that can be found on my GitHub. 
 
-Do you have a job at the company for me?
+Do you have any questions?
 Please contact me (EMail: p.larkowski90@gmail.com, LinkedIn: https://www.linkedin.com/in/piotr-larkowski)
