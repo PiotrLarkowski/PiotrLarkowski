@@ -13,7 +13,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 Hello 👋
-My name is Piotr Larkowski and I am looking for a job in the IT industry.
+My name is Piotr Larkowski. 
+I primarily program in Java, but you will also find projects of mine from other areas here.
 
 I am currently developing sample projects that can be found on my GitHub. 
 
